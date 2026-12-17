@@ -1,0 +1,26 @@
+{
+  "name": "whiteboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Real-time collaborative whiteboard with a hand-written CRDT, offline editing and WebSocket sync",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node src/server/main.ts",
+    "dev": "npm run build && npm start",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "loadtest": "node scripts/loadtest.ts"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.23.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/ws": "^8.18.2",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
